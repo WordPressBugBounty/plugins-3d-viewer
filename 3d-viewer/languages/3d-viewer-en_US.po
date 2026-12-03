@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.1\n"
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T12:14:59+00:00\n"
+"POT-Creation-Date: 2026-12-02T06:26:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: 3d-viewer\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: 3d-viewer.php
-msgid "Easily display interactive 3D models on the web. Supported File type .glb, .gltf,obj 3ds stl ply off 3dm fbx dae wrl 3mf amf ifc brep step iges fcstd bim"
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
 msgstr ""
 
 #. Author of the plugin
@@ -95,7 +95,7 @@ msgstr ""
 #. translators: %s: URL to the settings page.
 #: inc/Addons/ModelViewer.php:110
 #: inc/Field/Viewer.php:194
-#: inc/Woocommerce/ProductMeta.php:102
+#: inc/Woocommerce/ProductMeta.php:112
 #, php-format
 msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
 msgstr ""
@@ -141,7 +141,7 @@ msgstr ""
 #: inc/Addons/ModelViewer.php:154
 #: inc/Field/Viewer.php:267
 #: inc/Integrations/Dokan/VendorPolicy.php:130
-#: inc/Woocommerce/ProductMeta.php:196
+#: inc/Woocommerce/ProductMeta.php:204
 msgid "None"
 msgstr ""
 
@@ -252,7 +252,7 @@ msgid "Show progress bar"
 msgstr ""
 
 #: inc/Addons/ModelViewer.php:244
-#: inc/Field/Settings.php:163
+#: inc/Field/Settings.php:164
 #: inc/Field/Viewer.php:407
 msgid "Enable Zoom"
 msgstr ""
@@ -307,7 +307,7 @@ msgstr ""
 
 #: inc/Addons/ModelViewer.php:324
 #: inc/Field/Viewer.php:499
-#: inc/Woocommerce/ProductMeta.php:179
+#: inc/Woocommerce/ProductMeta.php:188
 #: build/blocks/3d-viewer/index.js:1
 #: build/dokan-vendor.js:1
 msgid "Enable AR"
@@ -364,20 +364,20 @@ msgstr ""
 msgid "Select a model to preview it here."
 msgstr ""
 
-#: inc/admin.php:206
+#: inc/admin.php:209
 msgid "Help & Demos - 3D Viewer"
 msgstr ""
 
-#: inc/admin.php:207
+#: inc/admin.php:210
 msgid "Help & Demos"
 msgstr ""
 
-#: inc/admin.php:223
-#: inc/admin.php:237
+#: inc/admin.php:226
+#: inc/admin.php:240
 msgid "Guided Setup - 3D Viewer"
 msgstr ""
 
-#: inc/admin.php:224
+#: inc/admin.php:227
 #: build/dashboard.js:1
 msgid "Guided Setup"
 msgstr ""
@@ -488,17 +488,39 @@ msgstr ""
 msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
 msgstr ""
 
-#: inc/Base/EnqueueAssets.php:110
+#: inc/Base/EnqueueAssets.php:112
 #: inc/Base/PostTypeModelViewer.php:300
 msgid "Copy and paste this shortcode into your posts, pages and widget"
 msgstr ""
 
-#: inc/Base/ExtendMimeType.php:34
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr ""
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr ""
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr ""
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr ""
+
+#: inc/Base/ExtendMimeType.php:107
 msgid "3D models"
 msgstr ""
 
 #. translators: %s: comma-separated list of 3D model file extensions.
-#: inc/Base/ExtendMimeType.php:36
+#: inc/Base/ExtendMimeType.php:109
 #, php-format
 msgid "This is not a 3D model file. Upload one of: %s."
 msgstr ""
@@ -544,11 +566,8 @@ msgid "3D Viewer"
 msgstr ""
 
 #: inc/Base/PostTypeModelViewer.php:203
-msgid "Add New"
-msgstr ""
-
 #: inc/Base/PostTypeModelViewer.php:204
-msgid " Add New"
+msgid "Add New"
 msgstr ""
 
 #: inc/Base/PostTypeModelViewer.php:205
@@ -572,7 +591,7 @@ msgid "All 3D Viewers"
 msgstr ""
 
 #: inc/Base/PostTypeModelViewer.php:210
-msgid "Sorry, we couldn't find the Feed you are looking for."
+msgid "No 3D viewers found."
 msgstr ""
 
 #: inc/Base/PostTypeModelViewer.php:212
@@ -661,38 +680,70 @@ msgstr ""
 msgid "Layout"
 msgstr ""
 
+#. translators: %d: Lifetime discount percentage.
+#: inc/Deal.php:74
+#, php-format
+msgid "up to %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: inc/Deal.php:76
+#, php-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: %d: Lifetime discount percentage.
+#: inc/Deal.php:113
+#, php-format
+msgid "UP TO %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: inc/Deal.php:115
+#, php-format
+msgid "%d%% OFF"
+msgstr ""
+
+#: inc/Deal.php:119
+msgid "Black Friday Deal - 3D Viewer"
+msgstr ""
+
+#: inc/Deal.php:120
+msgid "Black Friday"
+msgstr ""
+
 #: inc/Field/Settings.php:79
 #: inc/Field/Viewer.php:160
 msgid "3D Viewer Settings"
 msgstr ""
 
-#: inc/Field/Settings.php:93
+#: inc/Field/Settings.php:94
 msgid "General"
 msgstr ""
 
-#: inc/Field/Settings.php:93
+#: inc/Field/Settings.php:94
 msgid "General Settings"
 msgstr ""
 
-#: inc/Field/Settings.php:100
+#: inc/Field/Settings.php:101
 msgid "Allowed Mime Types"
 msgstr ""
 
-#: inc/Field/Settings.php:101
+#: inc/Field/Settings.php:102
 msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
 msgstr ""
 
-#: inc/Field/Settings.php:110
+#: inc/Field/Settings.php:111
 msgid "Delete data on uninstall"
 msgstr ""
 
-#: inc/Field/Settings.php:112
+#: inc/Field/Settings.php:113
 msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
 msgstr ""
 
-#: inc/Field/Settings.php:113
-#: inc/Field/Settings.php:155
-#: inc/Field/Settings.php:165
+#: inc/Field/Settings.php:114
+#: inc/Field/Settings.php:156
+#: inc/Field/Settings.php:166
 #: inc/Field/Viewer.php:410
 #: inc/Field/Viewer.php:424
 #: inc/Field/Viewer.php:435
@@ -705,9 +756,9 @@ msgstr ""
 msgid "Yes"
 msgstr ""
 
-#: inc/Field/Settings.php:114
-#: inc/Field/Settings.php:156
-#: inc/Field/Settings.php:166
+#: inc/Field/Settings.php:115
+#: inc/Field/Settings.php:157
+#: inc/Field/Settings.php:167
 #: inc/Field/Viewer.php:411
 #: inc/Field/Viewer.php:425
 #: inc/Field/Viewer.php:436
@@ -720,133 +771,133 @@ msgstr ""
 msgid "No"
 msgstr ""
 
-#: inc/Field/Settings.php:130
+#: inc/Field/Settings.php:131
 msgid "WooCommerce"
 msgstr ""
 
-#: inc/Field/Settings.php:130
+#: inc/Field/Settings.php:131
 msgid "Woocommerce Settings"
 msgstr ""
 
-#: inc/Field/Settings.php:137
+#: inc/Field/Settings.php:138
 msgid "Woocommerce"
 msgstr ""
 
-#: inc/Field/Settings.php:138
+#: inc/Field/Settings.php:139
 msgid "Adds 3D models to products and shows them on product pages."
 msgstr ""
 
-#: inc/Field/Settings.php:145
+#: inc/Field/Settings.php:146
 msgid "Theme Compatibility Mode"
 msgstr ""
 
-#: inc/Field/Settings.php:146
+#: inc/Field/Settings.php:147
 msgid "Enable if 3D Viewer is not compatible with this theme"
 msgstr ""
 
-#: inc/Field/Settings.php:153
+#: inc/Field/Settings.php:154
 #: inc/Field/Viewer.php:395
 msgid "Moving Controls"
 msgstr ""
 
-#: inc/Field/Settings.php:154
+#: inc/Field/Settings.php:155
 msgid "Lets visitors rotate and pan the model with the mouse or a finger."
 msgstr ""
 
-#: inc/Field/Settings.php:164
+#: inc/Field/Settings.php:165
 msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
 msgstr ""
 
-#: inc/Field/Settings.php:176
+#: inc/Field/Settings.php:177
 #: inc/Field/Viewer.php:470
 msgid "Loading Type"
 msgstr ""
 
-#: inc/Field/Settings.php:177
+#: inc/Field/Settings.php:178
 msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
 msgstr ""
 
-#: inc/Field/Settings.php:179
+#: inc/Field/Settings.php:180
 #: inc/Field/Viewer.php:473
 #: 3d-viewer-block/build/index.js:1
 msgid "Auto"
 msgstr ""
 
-#: inc/Field/Settings.php:180
+#: inc/Field/Settings.php:181
 #: inc/Field/Viewer.php:474
 #: 3d-viewer-block/build/index.js:1
 msgid "Lazy"
 msgstr ""
 
-#: inc/Field/Settings.php:181
+#: inc/Field/Settings.php:182
 #: inc/Field/Viewer.php:475
 #: 3d-viewer-block/build/index.js:1
 msgid "Eager"
 msgstr ""
 
-#: inc/Field/Settings.php:195
+#: inc/Field/Settings.php:196
 msgid "Woo Selectors"
 msgstr ""
 
-#: inc/Field/Settings.php:195
+#: inc/Field/Settings.php:196
 msgid "WooCommerce Selectors"
 msgstr ""
 
-#: inc/Field/Settings.php:204
+#: inc/Field/Settings.php:205
 msgid "Gallery Selector"
 msgstr ""
 
-#: inc/Field/Settings.php:205
+#: inc/Field/Settings.php:206
 msgid "Write here the gallery selector"
 msgstr ""
 
-#: inc/Field/Settings.php:213
+#: inc/Field/Settings.php:214
 msgid "Gallery Item Selector"
 msgstr ""
 
-#: inc/Field/Settings.php:214
+#: inc/Field/Settings.php:215
 msgid "Write here the gallery item selector"
 msgstr ""
 
-#: inc/Field/Settings.php:222
+#: inc/Field/Settings.php:223
 msgid "Gallery Item Active Selector"
 msgstr ""
 
-#: inc/Field/Settings.php:223
+#: inc/Field/Settings.php:224
 msgid "Write here the gallery item active selector"
 msgstr ""
 
-#: inc/Field/Settings.php:231
+#: inc/Field/Settings.php:232
 msgid "Gallery Thumbnail Item Selector"
 msgstr ""
 
-#: inc/Field/Settings.php:232
+#: inc/Field/Settings.php:233
 msgid "Write here the gallery thumbnail item selector"
 msgstr ""
 
-#: inc/Field/Settings.php:240
+#: inc/Field/Settings.php:241
 msgid "Gallery Trigger Selector"
 msgstr ""
 
-#: inc/Field/Settings.php:241
+#: inc/Field/Settings.php:242
 msgid "Write here the gallery trigger selector"
 msgstr ""
 
-#: inc/Field/Settings.php:252
+#: inc/Field/Settings.php:253
 msgid "Shortcode Generator"
 msgstr ""
 
-#: inc/Field/Settings.php:260
+#: inc/Field/Settings.php:261
 msgid "Enable Gutenberg"
 msgstr ""
 
-#: inc/Field/Settings.php:261
+#: inc/Field/Settings.php:262
 msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
 msgstr ""
 
 #. translators: 1: 3D file extension, 2: URL to the settings page.
 #: inc/Field/Viewer.php:204
-#: inc/Woocommerce/ProductMeta.php:112
+#: inc/Woocommerce/ProductMeta.php:122
 #, php-format
 msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
 msgstr ""
@@ -865,7 +916,7 @@ msgid "Upload Source"
 msgstr ""
 
 #: inc/Field/Viewer.php:254
-#: inc/Woocommerce/ProductMeta.php:154
+#: inc/Woocommerce/ProductMeta.php:164
 msgid "3D Source"
 msgstr ""
 
@@ -1054,7 +1105,7 @@ msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their
 msgstr ""
 
 #: inc/Field/Viewer.php:511
-#: inc/Woocommerce/ProductMeta.php:155
+#: inc/Woocommerce/ProductMeta.php:165
 msgid "Upload Model Or Input Valid Model url"
 msgstr ""
 
@@ -1063,7 +1114,7 @@ msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D mod
 msgstr ""
 
 #: inc/Field/Viewer.php:513
-#: inc/Woocommerce/ProductMeta.php:157
+#: inc/Woocommerce/ProductMeta.php:167
 msgid "Paste a URL or upload a file"
 msgstr ""
 
@@ -1156,7 +1207,7 @@ msgid "Shown while the 3D model loads."
 msgstr ""
 
 #: inc/Integrations/Dokan/ClassicForm.php:182
-#: inc/Woocommerce/ProductMeta.php:187
+#: inc/Woocommerce/ProductMeta.php:196
 #: build/dokan-vendor.js:1
 msgid "USDZ model (iOS AR)"
 msgstr ""
@@ -1204,7 +1255,7 @@ msgstr ""
 
 #: inc/Integrations/Dokan/ClassicForm.php:273
 #: inc/Integrations/Dokan/Settings.php:215
-#: inc/Woocommerce/ProductMeta.php:229
+#: inc/Woocommerce/ProductMeta.php:237
 #: build/dokan-vendor.js:1
 #: build/fluentcart-admin.js:1
 msgid "Background"
@@ -1433,12 +1484,12 @@ msgid "This 3D model has extra settings from the marketplace admin, so only the 
 msgstr ""
 
 #: inc/Integrations/Dokan/VendorPolicy.php:131
-#: inc/Woocommerce/ProductMeta.php:197
+#: inc/Woocommerce/ProductMeta.php:205
 msgid "Top of the product image"
 msgstr ""
 
 #: inc/Integrations/Dokan/VendorPolicy.php:132
-#: inc/Woocommerce/ProductMeta.php:198
+#: inc/Woocommerce/ProductMeta.php:206
 msgid "Bottom of the product image"
 msgstr ""
 
@@ -1499,49 +1550,55 @@ msgstr ""
 msgid "View the 3D model"
 msgstr ""
 
-#: inc/Promo.php:136
-msgid "Upgrade to Pro & Save 45% This Black Friday!"
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: inc/Promo.php:127
+#, php-format
+msgid "Upgrade to Pro & Save %s This Black Friday!"
 msgstr ""
 
-#: inc/Promo.php:423
-msgid "FLAT 45% OFF!"
+#. translators: %d: Lifetime discount percentage.
+#: inc/Promo.php:418
+#, php-format
+msgid "UP TO %d%% OFF!"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%".
+#: inc/Promo.php:420
+#, php-format
+msgid "FLAT %s OFF!"
 msgstr ""
 
 #. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
-#: inc/Promo.php:441
+#: inc/Promo.php:439
 #, php-format
 msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
 msgstr ""
 
-#: inc/Promo.php:444
+#: inc/Promo.php:442
 msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
 msgstr ""
 
-#: inc/Promo.php:447
+#: inc/Promo.php:445
 msgid "Hotspots & Annotations"
 msgstr ""
 
-#: inc/Promo.php:448
+#: inc/Promo.php:446
 msgid "Real-Time 3D Product Configuration"
 msgstr ""
 
-#: inc/Promo.php:449
+#: inc/Promo.php:447
 msgid "WooCommerce 3D Gallery"
 msgstr ""
 
-#: inc/Promo.php:450
+#: inc/Promo.php:448
 msgid "More 3D Formats"
 msgstr ""
 
-#: inc/Promo.php:451
-msgid "AR on Product Pages"
-msgstr ""
-
-#: inc/Promo.php:457
+#: inc/Promo.php:454
 msgid "Unlock PRO Features →"
 msgstr ""
 
-#: inc/Promo.php:462
+#: inc/Promo.php:459
 #: build/dashboard.js:1
 msgid "Dismiss"
 msgstr ""
@@ -1550,83 +1607,83 @@ msgstr ""
 msgid "This 3D viewer has no model yet."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:46
+#: inc/Woocommerce/ProductMeta.php:56
 msgid "3D Product Settings"
 msgstr ""
 
 #. translators: %s: URL to the settings page.
-#: inc/Woocommerce/ProductMeta.php:131
+#: inc/Woocommerce/ProductMeta.php:141
 #, php-format
 msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:143
+#: inc/Woocommerce/ProductMeta.php:153
 msgid "Support"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:144
+#: inc/Woocommerce/ProductMeta.php:154
 msgid "Please leave a message if you encounter any issues on the product page."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:145
+#: inc/Woocommerce/ProductMeta.php:155
 msgid "Support Center"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:146
+#: inc/Woocommerce/ProductMeta.php:156
 msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:156
+#: inc/Woocommerce/ProductMeta.php:166
 msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:164
+#: inc/Woocommerce/ProductMeta.php:174
 msgid "3D Poster"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:165
+#: inc/Woocommerce/ProductMeta.php:175
 msgid "Upload Poster Or Input Valid poster/image url"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:166
+#: inc/Woocommerce/ProductMeta.php:176
 msgid "Paste a URL or upload an image"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:167
+#: inc/Woocommerce/ProductMeta.php:177
 msgid "This image will display until the model is either loaded or fails to load."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:180
+#: inc/Woocommerce/ProductMeta.php:189
 msgid "Let visitors view the model in their own space on supported devices."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:188
+#: inc/Woocommerce/ProductMeta.php:197
 msgid "Optional .usdz file used for AR on iPhone and iPad."
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:199
+#: inc/Woocommerce/ProductMeta.php:207
 msgid "Replace Product Image with 3D"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:200
+#: inc/Woocommerce/ProductMeta.php:208
 msgid "Show 3D on First Image of Woocommerce Gallery"
 msgstr ""
 
 #. translators: %s: stored viewer position key.
-#: inc/Woocommerce/ProductMeta.php:207
+#: inc/Woocommerce/ProductMeta.php:215
 #, php-format
 msgid "%s (Premium)"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:216
+#: inc/Woocommerce/ProductMeta.php:224
 msgid "3D Viewer Position"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:217
+#: inc/Woocommerce/ProductMeta.php:225
 msgid "Select the position of the viewer"
 msgstr ""
 
-#: inc/Woocommerce/ProductMeta.php:230
+#: inc/Woocommerce/ProductMeta.php:238
 msgid "Set Background color"
 msgstr ""
 
@@ -3452,6 +3509,55 @@ msgid "Light a model with an HDR photo, then show it as the background. Both set
 msgstr ""
 
 #: build/dashboard.js:1
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock the product configurator, hotspots, multi-model galleries and a 3D model for every WooCommerce variation."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Switch a product between colourways with no page reload."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Pin labels, images and videos to points on the model."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Show product variants in one viewer with a thumbnail strip."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "The viewer changes model when a shopper picks a variation."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow and exposure controls"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Tune lighting, shadows, exposure, auto-rotate and the first camera angle."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Pick model files from S3, R2, Google Drive, Dropbox and more."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Explore 56 Industry Demos"
+msgstr ""
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
+msgstr ""
+
+#: build/dashboard.js:1
 msgid "Add the Block"
 msgstr ""
 
@@ -3554,10 +3660,6 @@ msgstr ""
 
 #: build/dashboard.js:1
 msgid "Multiple models in one viewer gallery"
-msgstr ""
-
-#: build/dashboard.js:1
-msgid "A 3D model for each WooCommerce variation"
 msgstr ""
 
 #: build/dokan-vendor.js:1
